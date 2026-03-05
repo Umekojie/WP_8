@@ -1,0 +1,15 @@
+Explain how creating and using classes supports Object Oriented Programming and S.O.L.I.D. design 
+principles, give specific examples
+Creating and using classes supports object oriented programming and S.O.L.I.D design principles because
+ it is a way to keep your code organized as your projects get bigger. This method combines variables
+together so that they are not floating around for example you can use a dog class to group a dogs
+age, breed, name, behaviors. this is encapsulation it keep everything in one neat space that is  
+easy to find.
+SOLID principles also benefits from this because it still helps you stay organized. A big thing for 
+this is the Single responsibility principle which is mostly shown through composition where you break 
+a large 'everything' class in to smaller focused classes. This makes it easier to debug, and there is
+more reusability. If we look at a car it would be like breaking the crank-pulley but when you go to 
+look for the broken piece everything is in a kit, that wouldn't be helpful in fixing the part. Or if
+the mechanic only knows that it is in the right side of your engine, this is too wide of a group 
+using classes is like ruling out separate pieces of the engine without touching the rest. this makes 
+it so that you do not accidently mess up the rest of the parts finding the error.
